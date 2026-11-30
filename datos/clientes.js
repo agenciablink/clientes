@@ -2749,6 +2749,23 @@ window.BLINK_CLIENTS = [
         "height": 1920
       },
       {
+        "id": "LU-S10",
+        "date": "2026-12-17",
+        "week": 3,
+        "type": "Story",
+        "title": "Agenda tu evaluación",
+        "headline": "Agenda tu evaluación",
+        "caption": "Conoce las opciones de rehabilitación oral y agenda una evaluación para recibir una orientación personalizada.",
+        "objective": "Conversión: evaluaciones",
+        "graphic": "Consultorio cálido desenfocado con implante de muestra e instrumental en primer plano, composición editorial limpia y CTA protagonista.",
+        "image": "img/lumina-dental/LU-S10.png",
+        "imageTarget": "img/lumina-dental/LU-S10.png",
+        "status": "Por revisar",
+        "notes": "Arte propuesto para aprobación. Fotografía ilustrativa generada; validar identidad del equipo, instalaciones, tratamientos y disponibilidad con Lúmina antes de publicar.",
+        "width": 1080,
+        "height": 1920
+      },
+      {
         "id": "LU-V03",
         "date": "2026-12-18",
         "week": 3,
