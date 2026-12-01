@@ -2913,5 +2913,717 @@ window.BLINK_CLIENTS = [
         "height": 1350
       }
     ]
+  },
+  {
+    "id": "kamiraku-spa",
+    "name": "Kamiraku Spa",
+    "sector": "Salón de belleza · manicure, pedicure y pestañas",
+    "logo": "img/marcas/kamiraku-spa.png",
+    "color": "#702DB6",
+    "services": [
+      "Planificación de contenido",
+      "Diseño de posts y stories",
+      "Producción de reels",
+      "Campaña Meta Ads local"
+    ],
+    "campaign": "Lista para cada momento. Diciembre se celebra de principio a fin.",
+    "period": "1 — 31 dic. 2026",
+    "sourceNote": "Campaña de diciembre: 12 reels (7 comerciales, incluido ubicación; 5 de valor), 5 posts y 5 stories comerciales.",
+    "pieces": [
+      {
+        "id": "KA-P01",
+        "date": "2026-12-01",
+        "week": 1,
+        "type": "Post",
+        "title": "Lista para cada momento",
+        "headline": "Lista para cada momento",
+        "caption": "Diciembre está lleno de planes. Prepárate con manicure, pedicure y pestañas. Consulta nuestras promociones y reserva tu cita.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Presentar los tres servicios con fotografías y una sola llamada a reservar.",
+        "image": "img/kamiraku-spa/KA-P01.png",
+        "imageTarget": "img/kamiraku-spa/KA-P01.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar.",
+        "width": 1080,
+        "height": 1350,
+        "focus": "Venta",
+        "channels": "Instagram / Facebook"
+      },
+      {
+        "id": "KA-S01",
+        "date": "2026-12-04",
+        "week": 1,
+        "type": "Story",
+        "title": "Agenda tu cita de diciembre",
+        "headline": "Agenda tu cita de diciembre",
+        "caption": "¿Tienes una cena, reunión o cita especial? Escríbenos y consulta disponibilidad.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Manicure en primer plano y llamada a reservar.",
+        "image": "img/kamiraku-spa/KA-S01.png",
+        "imageTarget": "img/kamiraku-spa/KA-S01.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Venta",
+        "channels": "Instagram / Facebook Stories"
+      },
+      {
+        "id": "KA-V01",
+        "date": "2026-12-07",
+        "week": 2,
+        "type": "Video",
+        "title": "Tu salón cerca de ti",
+        "headline": "Tu salón cerca de ti",
+        "caption": "Conoce Kamiraku Spa en Av. 12 de Octubre 1731 – Los Libertadores. Consulta por manicure, pedicure y pestañas.\nWhatsApp: 946 390 771.",
+        "objective": "Ubicación / venta · Reservas por WhatsApp",
+        "graphic": "Grabar fachada real, recorrido desde una referencia conocida, ingreso y atención.",
+        "image": "img/kamiraku-spa/KA-V01.png",
+        "imageTarget": "img/kamiraku-spa/KA-V01.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar. Portada simulada; sustituir por fotograma del video real tras grabar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Ubicación / venta",
+        "channels": "Instagram Reels / Facebook Reels",
+        "concept": "Tu salón cerca de ti",
+        "scriptBlocks": [
+          {
+            "label": "00–04 s",
+            "direction": "Gancho a cámara o primer plano",
+            "text": "¿Vives cerca de Los Libertadores y todavía no nos conoces?"
+          },
+          {
+            "label": "04–20 s",
+            "direction": "Grabar fachada real, recorrido desde una referencia conocida, ingreso y atención.",
+            "text": "Conoce Kamiraku Spa en Av. 12 de Octubre 1731 – Los Libertadores. Consulta por manicure, pedicure y pestañas."
+          },
+          {
+            "label": "20–27 s",
+            "direction": "Resultado y cierre con logo",
+            "text": "Agenda tu cita por WhatsApp: 946 390 771."
+          }
+        ],
+        "script": "00–04 s | Gancho a cámara o primer plano\n¿Vives cerca de Los Libertadores y todavía no nos conoces?\n\n04–20 s | Grabar fachada real, recorrido desde una referencia conocida, ingreso y atención.\nConoce Kamiraku Spa en Av. 12 de Octubre 1731 – Los Libertadores. Consulta por manicure, pedicure y pestañas.\n\n20–27 s | Resultado y cierre con logo\nAgenda tu cita por WhatsApp: 946 390 771.",
+        "screenText": "Tu salón cerca de ti",
+        "referenceKind": "Portada de reel · propuesta",
+        "referenceTemplate": false,
+        "ads": "Propuesto para Meta Ads"
+      },
+      {
+        "id": "KA-P02",
+        "date": "2026-12-08",
+        "week": 2,
+        "type": "Post",
+        "title": "Manicure para tus fiestas",
+        "headline": "Manicure para tus fiestas",
+        "caption": "Luce tus manos en cada celebración. Consulta la promoción de manicure y agenda tu cita.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Primer plano de uñas festivas, título y CTA.",
+        "image": "img/kamiraku-spa/KA-P02.png",
+        "imageTarget": "img/kamiraku-spa/KA-P02.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar.",
+        "width": 1080,
+        "height": 1350,
+        "focus": "Venta",
+        "channels": "Instagram / Facebook"
+      },
+      {
+        "id": "KA-V02",
+        "date": "2026-12-09",
+        "week": 2,
+        "type": "Video",
+        "title": "3 diseños para diciembre",
+        "headline": "3 diseños para diciembre",
+        "caption": "Tres ideas para tus uñas: elegantes, navideñas y con brillo. ¿Cuál elegirías?",
+        "objective": "Valor · Educación y confianza",
+        "graphic": "Grabar tres diseños reales y mostrar cada acabado.",
+        "image": "img/kamiraku-spa/KA-V02.png",
+        "imageTarget": "img/kamiraku-spa/KA-V02.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar. Portada simulada; sustituir por fotograma del video real tras grabar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Valor",
+        "channels": "Instagram Reels / Facebook Reels",
+        "concept": "3 diseños para diciembre",
+        "scriptBlocks": [
+          {
+            "label": "00–04 s",
+            "direction": "Gancho a cámara o primer plano",
+            "text": "¿Qué diseño llevarías a tu próxima celebración?"
+          },
+          {
+            "label": "04–20 s",
+            "direction": "Grabar tres diseños reales y mostrar cada acabado.",
+            "text": "Tres ideas para tus uñas: elegantes, navideñas y con brillo. ¿Cuál elegirías?"
+          },
+          {
+            "label": "20–27 s",
+            "direction": "Resultado y cierre con logo",
+            "text": "Guarda este consejo y consulta con nuestra especialista."
+          }
+        ],
+        "script": "00–04 s | Gancho a cámara o primer plano\n¿Qué diseño llevarías a tu próxima celebración?\n\n04–20 s | Grabar tres diseños reales y mostrar cada acabado.\nTres ideas para tus uñas: elegantes, navideñas y con brillo. ¿Cuál elegirías?\n\n20–27 s | Resultado y cierre con logo\nGuarda este consejo y consulta con nuestra especialista.",
+        "screenText": "3 diseños para diciembre",
+        "referenceKind": "Portada de reel · propuesta",
+        "referenceTemplate": false,
+        "ads": "Orgánico"
+      },
+      {
+        "id": "KA-S02",
+        "date": "2026-12-10",
+        "week": 2,
+        "type": "Story",
+        "title": "Reserva tu manicure",
+        "headline": "Reserva tu manicure",
+        "caption": "Tu próxima celebración merece un manicure especial. Consulta nuestra promoción.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Foto de manicure y CTA directo.",
+        "image": "img/kamiraku-spa/KA-S02.png",
+        "imageTarget": "img/kamiraku-spa/KA-S02.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Venta",
+        "channels": "Instagram / Facebook Stories"
+      },
+      {
+        "id": "KA-V03",
+        "date": "2026-12-11",
+        "week": 2,
+        "type": "Video",
+        "title": "Pestañas para tu próxima cita",
+        "headline": "Pestañas para tu próxima cita",
+        "caption": "¿Tienes una salida especial? Realza tu mirada con nuestras opciones de pestañas. Consulta la promoción.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Grabar antes, aplicación y resultado real.",
+        "image": "img/kamiraku-spa/KA-V03.png",
+        "imageTarget": "img/kamiraku-spa/KA-V03.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar. Portada simulada; sustituir por fotograma del video real tras grabar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Venta",
+        "channels": "Instagram Reels / Facebook Reels",
+        "concept": "Pestañas para tu próxima cita",
+        "scriptBlocks": [
+          {
+            "label": "00–04 s",
+            "direction": "Gancho a cámara o primer plano",
+            "text": "¿Tienes una salida especial este fin de semana?"
+          },
+          {
+            "label": "04–20 s",
+            "direction": "Grabar antes, aplicación y resultado real.",
+            "text": "¿Tienes una salida especial? Realza tu mirada con nuestras opciones de pestañas. Consulta la promoción."
+          },
+          {
+            "label": "20–27 s",
+            "direction": "Resultado y cierre con logo",
+            "text": "Agenda tu cita por WhatsApp: 946 390 771."
+          }
+        ],
+        "script": "00–04 s | Gancho a cámara o primer plano\n¿Tienes una salida especial este fin de semana?\n\n04–20 s | Grabar antes, aplicación y resultado real.\n¿Tienes una salida especial? Realza tu mirada con nuestras opciones de pestañas. Consulta la promoción.\n\n20–27 s | Resultado y cierre con logo\nAgenda tu cita por WhatsApp: 946 390 771.",
+        "screenText": "Pestañas para tu próxima cita",
+        "referenceKind": "Portada de reel · propuesta",
+        "referenceTemplate": false,
+        "ads": "Orgánico"
+      },
+      {
+        "id": "KA-V04",
+        "date": "2026-12-14",
+        "week": 3,
+        "type": "Video",
+        "title": "Temporada de sandalias",
+        "headline": "Temporada de sandalias",
+        "caption": "Prepara tus pies para tus celebraciones. Consulta la promoción de pedicure.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Grabar limpieza, esmaltado y acabado del pedicure.",
+        "image": "img/kamiraku-spa/KA-V04.png",
+        "imageTarget": "img/kamiraku-spa/KA-V04.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar. Portada simulada; sustituir por fotograma del video real tras grabar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Venta",
+        "channels": "Instagram Reels / Facebook Reels",
+        "concept": "Temporada de sandalias",
+        "scriptBlocks": [
+          {
+            "label": "00–04 s",
+            "direction": "Gancho a cámara o primer plano",
+            "text": "¡Es temporada de sandalias!"
+          },
+          {
+            "label": "04–20 s",
+            "direction": "Grabar limpieza, esmaltado y acabado del pedicure.",
+            "text": "Prepara tus pies para tus celebraciones. Consulta la promoción de pedicure."
+          },
+          {
+            "label": "20–27 s",
+            "direction": "Resultado y cierre con logo",
+            "text": "Agenda tu cita por WhatsApp: 946 390 771."
+          }
+        ],
+        "script": "00–04 s | Gancho a cámara o primer plano\n¡Es temporada de sandalias!\n\n04–20 s | Grabar limpieza, esmaltado y acabado del pedicure.\nPrepara tus pies para tus celebraciones. Consulta la promoción de pedicure.\n\n20–27 s | Resultado y cierre con logo\nAgenda tu cita por WhatsApp: 946 390 771.",
+        "screenText": "Temporada de sandalias",
+        "referenceKind": "Portada de reel · propuesta",
+        "referenceTemplate": false,
+        "ads": "Orgánico"
+      },
+      {
+        "id": "KA-P03",
+        "date": "2026-12-15",
+        "week": 3,
+        "type": "Post",
+        "title": "Dúo manicure + pedicure",
+        "headline": "Dúo manicure + pedicure",
+        "caption": "Manos y pies listos para tus planes de diciembre. Consulta el precio del dúo y reserva.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Dos fotografías protagonistas, composición limpia.",
+        "image": "img/kamiraku-spa/KA-P03.png",
+        "imageTarget": "img/kamiraku-spa/KA-P03.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar.",
+        "width": 1080,
+        "height": 1350,
+        "focus": "Venta",
+        "channels": "Instagram / Facebook"
+      },
+      {
+        "id": "KA-V05",
+        "date": "2026-12-16",
+        "week": 3,
+        "type": "Video",
+        "title": "Tu cuidado es prioridad",
+        "headline": "Tu cuidado es prioridad",
+        "caption": "Conoce cómo preparamos los materiales antes de atenderte.",
+        "objective": "Confianza · Educación y confianza",
+        "graphic": "Grabar los protocolos reales de higiene y preparación del salón.",
+        "image": "img/kamiraku-spa/KA-V05.png",
+        "imageTarget": "img/kamiraku-spa/KA-V05.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar. Portada simulada; sustituir por fotograma del video real tras grabar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Confianza",
+        "channels": "Instagram Reels / Facebook Reels",
+        "concept": "Tu cuidado es prioridad",
+        "scriptBlocks": [
+          {
+            "label": "00–04 s",
+            "direction": "Gancho a cámara o primer plano",
+            "text": "¿Sabes cómo preparamos los materiales antes de atenderte?"
+          },
+          {
+            "label": "04–20 s",
+            "direction": "Grabar los protocolos reales de higiene y preparación del salón.",
+            "text": "Conoce cómo preparamos los materiales antes de atenderte."
+          },
+          {
+            "label": "20–27 s",
+            "direction": "Resultado y cierre con logo",
+            "text": "Guarda este consejo y consulta con nuestra especialista."
+          }
+        ],
+        "script": "00–04 s | Gancho a cámara o primer plano\n¿Sabes cómo preparamos los materiales antes de atenderte?\n\n04–20 s | Grabar los protocolos reales de higiene y preparación del salón.\nConoce cómo preparamos los materiales antes de atenderte.\n\n20–27 s | Resultado y cierre con logo\nGuarda este consejo y consulta con nuestra especialista.",
+        "screenText": "Tu cuidado es prioridad",
+        "referenceKind": "Portada de reel · propuesta",
+        "referenceTemplate": false,
+        "ads": "Orgánico"
+      },
+      {
+        "id": "KA-S03",
+        "date": "2026-12-17",
+        "week": 3,
+        "type": "Story",
+        "title": "Manicure + pedicure",
+        "headline": "Manicure + pedicure",
+        "caption": "Dos servicios, una cita. Consulta la promoción y disponibilidad.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Composición doble de uñas y pies.",
+        "image": "img/kamiraku-spa/KA-S03.png",
+        "imageTarget": "img/kamiraku-spa/KA-S03.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Venta",
+        "channels": "Instagram / Facebook Stories"
+      },
+      {
+        "id": "KA-V06",
+        "date": "2026-12-18",
+        "week": 3,
+        "type": "Video",
+        "title": "¿Qué pestañas van contigo?",
+        "headline": "¿Qué pestañas van contigo?",
+        "caption": "Conoce los estilos disponibles y elige con orientación de nuestra especialista.",
+        "objective": "Valor · Educación y confianza",
+        "graphic": "Especialista explica estilos reales y muestra ejemplos autorizados.",
+        "image": "img/kamiraku-spa/KA-V06.png",
+        "imageTarget": "img/kamiraku-spa/KA-V06.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar. Portada simulada; sustituir por fotograma del video real tras grabar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Valor",
+        "channels": "Instagram Reels / Facebook Reels",
+        "concept": "¿Qué pestañas van contigo?",
+        "scriptBlocks": [
+          {
+            "label": "00–04 s",
+            "direction": "Gancho a cámara o primer plano",
+            "text": "¿Natural o más definido?"
+          },
+          {
+            "label": "04–20 s",
+            "direction": "Especialista explica estilos reales y muestra ejemplos autorizados.",
+            "text": "Conoce los estilos disponibles y elige con orientación de nuestra especialista."
+          },
+          {
+            "label": "20–27 s",
+            "direction": "Resultado y cierre con logo",
+            "text": "Guarda este consejo y consulta con nuestra especialista."
+          }
+        ],
+        "script": "00–04 s | Gancho a cámara o primer plano\n¿Natural o más definido?\n\n04–20 s | Especialista explica estilos reales y muestra ejemplos autorizados.\nConoce los estilos disponibles y elige con orientación de nuestra especialista.\n\n20–27 s | Resultado y cierre con logo\nGuarda este consejo y consulta con nuestra especialista.",
+        "screenText": "¿Qué pestañas van contigo?",
+        "referenceKind": "Portada de reel · propuesta",
+        "referenceTemplate": false,
+        "ads": "Orgánico"
+      },
+      {
+        "id": "KA-V07",
+        "date": "2026-12-21",
+        "week": 4,
+        "type": "Video",
+        "title": "Lista para Navidad",
+        "headline": "Lista para Navidad",
+        "caption": "¿Ya tienes tu outfit? Completa tu preparación con manicure, pedicure y pestañas. Consulta el Pack Navidad.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Grabar los tres servicios y resultados en montaje dinámico.",
+        "image": "img/kamiraku-spa/KA-V07.png",
+        "imageTarget": "img/kamiraku-spa/KA-V07.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar. Portada simulada; sustituir por fotograma del video real tras grabar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Venta",
+        "channels": "Instagram Reels / Facebook Reels",
+        "concept": "Lista para Navidad",
+        "scriptBlocks": [
+          {
+            "label": "00–04 s",
+            "direction": "Gancho a cámara o primer plano",
+            "text": "¿Ya tienes tu outfit para Navidad?"
+          },
+          {
+            "label": "04–20 s",
+            "direction": "Grabar los tres servicios y resultados en montaje dinámico.",
+            "text": "¿Ya tienes tu outfit? Completa tu preparación con manicure, pedicure y pestañas. Consulta el Pack Navidad."
+          },
+          {
+            "label": "20–27 s",
+            "direction": "Resultado y cierre con logo",
+            "text": "Agenda tu cita por WhatsApp: 946 390 771."
+          }
+        ],
+        "script": "00–04 s | Gancho a cámara o primer plano\n¿Ya tienes tu outfit para Navidad?\n\n04–20 s | Grabar los tres servicios y resultados en montaje dinámico.\n¿Ya tienes tu outfit? Completa tu preparación con manicure, pedicure y pestañas. Consulta el Pack Navidad.\n\n20–27 s | Resultado y cierre con logo\nAgenda tu cita por WhatsApp: 946 390 771.",
+        "screenText": "Lista para Navidad",
+        "referenceKind": "Portada de reel · propuesta",
+        "referenceTemplate": false,
+        "ads": "Propuesto para Meta Ads"
+      },
+      {
+        "id": "KA-P04",
+        "date": "2026-12-22",
+        "week": 4,
+        "type": "Post",
+        "title": "Pack Navidad",
+        "headline": "Pack Navidad",
+        "caption": "Manicure + pedicure + pestañas. Consulta el precio del paquete y reserva según disponibilidad.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Tres servicios en una promoción protagonista.",
+        "image": "img/kamiraku-spa/KA-P04.png",
+        "imageTarget": "img/kamiraku-spa/KA-P04.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar.",
+        "width": 1080,
+        "height": 1350,
+        "focus": "Venta",
+        "channels": "Instagram / Facebook"
+      },
+      {
+        "id": "KA-V08",
+        "date": "2026-12-23",
+        "week": 4,
+        "type": "Video",
+        "title": "Cuida tus pestañas",
+        "headline": "Cuida tus pestañas",
+        "caption": "Aprende a cuidar tus pestañas durante las fiestas con las recomendaciones de nuestra especialista.",
+        "objective": "Valor · Educación y confianza",
+        "graphic": "Demostrar limpieza y cepillado según el servicio realizado.",
+        "image": "img/kamiraku-spa/KA-V08.png",
+        "imageTarget": "img/kamiraku-spa/KA-V08.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar. Portada simulada; sustituir por fotograma del video real tras grabar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Valor",
+        "channels": "Instagram Reels / Facebook Reels",
+        "concept": "Cuida tus pestañas",
+        "scriptBlocks": [
+          {
+            "label": "00–04 s",
+            "direction": "Gancho a cámara o primer plano",
+            "text": "¿Cómo cuidar tus pestañas durante las fiestas?"
+          },
+          {
+            "label": "04–20 s",
+            "direction": "Demostrar limpieza y cepillado según el servicio realizado.",
+            "text": "Aprende a cuidar tus pestañas durante las fiestas con las recomendaciones de nuestra especialista."
+          },
+          {
+            "label": "20–27 s",
+            "direction": "Resultado y cierre con logo",
+            "text": "Guarda este consejo y consulta con nuestra especialista."
+          }
+        ],
+        "script": "00–04 s | Gancho a cámara o primer plano\n¿Cómo cuidar tus pestañas durante las fiestas?\n\n04–20 s | Demostrar limpieza y cepillado según el servicio realizado.\nAprende a cuidar tus pestañas durante las fiestas con las recomendaciones de nuestra especialista.\n\n20–27 s | Resultado y cierre con logo\nGuarda este consejo y consulta con nuestra especialista.",
+        "screenText": "Cuida tus pestañas",
+        "referenceKind": "Portada de reel · propuesta",
+        "referenceTemplate": false,
+        "ads": "Orgánico"
+      },
+      {
+        "id": "KA-S04",
+        "date": "2026-12-24",
+        "week": 4,
+        "type": "Story",
+        "title": "Reserva para Año Nuevo",
+        "headline": "Reserva para Año Nuevo",
+        "caption": "Celebra el fin de año con tu cita de belleza. Consulta horarios disponibles.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Uñas festivas y CTA de reserva.",
+        "image": "img/kamiraku-spa/KA-S04.png",
+        "imageTarget": "img/kamiraku-spa/KA-S04.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Venta",
+        "channels": "Instagram / Facebook Stories"
+      },
+      {
+        "id": "KA-V09",
+        "date": "2026-12-26",
+        "week": 4,
+        "type": "Video",
+        "title": "Todavía queda una fiesta",
+        "headline": "Todavía queda una fiesta",
+        "caption": "Navidad pasó, pero aún queda Año Nuevo. Reserva tu manicure, pedicure o pestañas.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Mostrar diseños de fin de año y resultados de pestañas.",
+        "image": "img/kamiraku-spa/KA-V09.png",
+        "imageTarget": "img/kamiraku-spa/KA-V09.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar. Portada simulada; sustituir por fotograma del video real tras grabar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Venta",
+        "channels": "Instagram Reels / Facebook Reels",
+        "concept": "Todavía queda una fiesta",
+        "scriptBlocks": [
+          {
+            "label": "00–04 s",
+            "direction": "Gancho a cámara o primer plano",
+            "text": "Navidad terminó, pero todavía queda una fiesta."
+          },
+          {
+            "label": "04–20 s",
+            "direction": "Mostrar diseños de fin de año y resultados de pestañas.",
+            "text": "Navidad pasó, pero aún queda Año Nuevo. Reserva tu manicure, pedicure o pestañas."
+          },
+          {
+            "label": "20–27 s",
+            "direction": "Resultado y cierre con logo",
+            "text": "Agenda tu cita por WhatsApp: 946 390 771."
+          }
+        ],
+        "script": "00–04 s | Gancho a cámara o primer plano\nNavidad terminó, pero todavía queda una fiesta.\n\n04–20 s | Mostrar diseños de fin de año y resultados de pestañas.\nNavidad pasó, pero aún queda Año Nuevo. Reserva tu manicure, pedicure o pestañas.\n\n20–27 s | Resultado y cierre con logo\nAgenda tu cita por WhatsApp: 946 390 771.",
+        "screenText": "Todavía queda una fiesta",
+        "referenceKind": "Portada de reel · propuesta",
+        "referenceTemplate": false,
+        "ads": "Orgánico"
+      },
+      {
+        "id": "KA-V10",
+        "date": "2026-12-28",
+        "week": 5,
+        "type": "Video",
+        "title": "Tu última cita del año",
+        "headline": "Tu última cita del año",
+        "caption": "Antes de recibir el 2027, regálate un momento para ti. Consulta el pack de fin de año.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Montaje real de los tres servicios, cierre con reserva.",
+        "image": "img/kamiraku-spa/KA-V10.png",
+        "imageTarget": "img/kamiraku-spa/KA-V10.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar. Portada simulada; sustituir por fotograma del video real tras grabar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Venta",
+        "channels": "Instagram Reels / Facebook Reels",
+        "concept": "Tu última cita del año",
+        "scriptBlocks": [
+          {
+            "label": "00–04 s",
+            "direction": "Gancho a cámara o primer plano",
+            "text": "Antes de recibir el 2027, regálate un momento para ti."
+          },
+          {
+            "label": "04–20 s",
+            "direction": "Montaje real de los tres servicios, cierre con reserva.",
+            "text": "Antes de recibir el 2027, regálate un momento para ti. Consulta el pack de fin de año."
+          },
+          {
+            "label": "20–27 s",
+            "direction": "Resultado y cierre con logo",
+            "text": "Agenda tu cita por WhatsApp: 946 390 771."
+          }
+        ],
+        "script": "00–04 s | Gancho a cámara o primer plano\nAntes de recibir el 2027, regálate un momento para ti.\n\n04–20 s | Montaje real de los tres servicios, cierre con reserva.\nAntes de recibir el 2027, regálate un momento para ti. Consulta el pack de fin de año.\n\n20–27 s | Resultado y cierre con logo\nAgenda tu cita por WhatsApp: 946 390 771.",
+        "screenText": "Tu última cita del año",
+        "referenceKind": "Portada de reel · propuesta",
+        "referenceTemplate": false,
+        "ads": "Propuesto para Meta Ads"
+      },
+      {
+        "id": "KA-P05",
+        "date": "2026-12-29",
+        "week": 5,
+        "type": "Post",
+        "title": "Pack Año Nuevo",
+        "headline": "Pack Año Nuevo",
+        "caption": "Despide el año lista para celebrar. Manicure + pedicure + pestañas. Consulta nuestra promoción.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Composición editorial con los tres servicios y detalle plata.",
+        "image": "img/kamiraku-spa/KA-P05.png",
+        "imageTarget": "img/kamiraku-spa/KA-P05.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar.",
+        "width": 1080,
+        "height": 1350,
+        "focus": "Venta",
+        "channels": "Instagram / Facebook"
+      },
+      {
+        "id": "KA-V11",
+        "date": "2026-12-30",
+        "week": 5,
+        "type": "Video",
+        "title": "Haz que tu manicure dure más",
+        "headline": "Haz que tu manicure dure más",
+        "caption": "Hidrata tus cutículas, protege tus manos durante tareas domésticas y evita usar las uñas como herramientas.",
+        "objective": "Valor · Educación y confianza",
+        "graphic": "Demostrar los tres cuidados con manos reales.",
+        "image": "img/kamiraku-spa/KA-V11.png",
+        "imageTarget": "img/kamiraku-spa/KA-V11.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar. Portada simulada; sustituir por fotograma del video real tras grabar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Valor",
+        "channels": "Instagram Reels / Facebook Reels",
+        "concept": "Haz que tu manicure dure más",
+        "scriptBlocks": [
+          {
+            "label": "00–04 s",
+            "direction": "Gancho a cámara o primer plano",
+            "text": "Tres cuidados para que tu manicure dure más."
+          },
+          {
+            "label": "04–20 s",
+            "direction": "Demostrar los tres cuidados con manos reales.",
+            "text": "Hidrata tus cutículas, protege tus manos durante tareas domésticas y evita usar las uñas como herramientas."
+          },
+          {
+            "label": "20–27 s",
+            "direction": "Resultado y cierre con logo",
+            "text": "Guarda este consejo y consulta con nuestra especialista."
+          }
+        ],
+        "script": "00–04 s | Gancho a cámara o primer plano\nTres cuidados para que tu manicure dure más.\n\n04–20 s | Demostrar los tres cuidados con manos reales.\nHidrata tus cutículas, protege tus manos durante tareas domésticas y evita usar las uñas como herramientas.\n\n20–27 s | Resultado y cierre con logo\nGuarda este consejo y consulta con nuestra especialista.",
+        "screenText": "Haz que tu manicure dure más",
+        "referenceKind": "Portada de reel · propuesta",
+        "referenceTemplate": false,
+        "ads": "Orgánico"
+      },
+      {
+        "id": "KA-S05",
+        "date": "2026-12-30",
+        "week": 5,
+        "type": "Story",
+        "title": "Últimas citas del año",
+        "headline": "Últimas citas del año",
+        "caption": "Consulta los horarios disponibles antes de finalizar diciembre. Reserva por WhatsApp.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Primer plano de pestañas y CTA; confirmar disponibilidad.",
+        "image": "img/kamiraku-spa/KA-S05.png",
+        "imageTarget": "img/kamiraku-spa/KA-S05.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Venta",
+        "channels": "Instagram / Facebook Stories"
+      },
+      {
+        "id": "KA-V12",
+        "date": "2026-12-31",
+        "week": 5,
+        "type": "Video",
+        "title": "Un año realzando tu belleza",
+        "headline": "Un año realzando tu belleza",
+        "caption": "Gracias por acompañarnos. Comienza el 2027 con una nueva cita en Kamiraku.\nWhatsApp: 946 390 771.",
+        "objective": "Venta · Reservas por WhatsApp",
+        "graphic": "Recopilar resultados y momentos reales del mes; cierre con reservas de enero.",
+        "image": "img/kamiraku-spa/KA-V12.png",
+        "imageTarget": "img/kamiraku-spa/KA-V12.png",
+        "status": "Por revisar",
+        "notes": "Propuesta visual referencial basada en el moodboard; no representa imágenes reales del salón. Validar precios, disponibilidad y servicios antes de publicar. Portada simulada; sustituir por fotograma del video real tras grabar.",
+        "width": 1080,
+        "height": 1920,
+        "focus": "Venta",
+        "channels": "Instagram Reels / Facebook Reels",
+        "concept": "Un año realzando tu belleza",
+        "scriptBlocks": [
+          {
+            "label": "00–04 s",
+            "direction": "Gancho a cámara o primer plano",
+            "text": "Gracias por compartir diciembre con nosotros."
+          },
+          {
+            "label": "04–20 s",
+            "direction": "Recopilar resultados y momentos reales del mes; cierre con reservas de enero.",
+            "text": "Gracias por acompañarnos. Comienza el 2027 con una nueva cita en Kamiraku."
+          },
+          {
+            "label": "20–27 s",
+            "direction": "Resultado y cierre con logo",
+            "text": "Agenda tu cita por WhatsApp: 946 390 771."
+          }
+        ],
+        "script": "00–04 s | Gancho a cámara o primer plano\nGracias por compartir diciembre con nosotros.\n\n04–20 s | Recopilar resultados y momentos reales del mes; cierre con reservas de enero.\nGracias por acompañarnos. Comienza el 2027 con una nueva cita en Kamiraku.\n\n20–27 s | Resultado y cierre con logo\nAgenda tu cita por WhatsApp: 946 390 771.",
+        "screenText": "Un año realzando tu belleza",
+        "referenceKind": "Portada de reel · propuesta",
+        "referenceTemplate": false,
+        "ads": "Orgánico"
+      }
+    ]
   }
 ];
