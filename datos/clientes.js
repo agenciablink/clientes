@@ -3625,5 +3625,538 @@ window.BLINK_CLIENTS = [
         "ads": "Orgánico"
       }
     ]
+  },
+  {
+    "id": "car-wash-el-bandido",
+    "name": "Car Wash El Bandido",
+    "sector": "Lavado y cuidado automotriz",
+    "logo": "img/marcas/car-wash-el-bandido.png",
+    "color": "#009EE5",
+    "services": [
+      "Planificación de contenido",
+      "8 reels y portadas",
+      "3 posts fijos y 6 piezas de cuenta regresiva",
+      "Cobertura de chocolatada",
+      "Campaña Meta Ads"
+    ],
+    "campaign": "Diciembre en modo Bandido · Tu nave también merece cerrar el año como se debe.",
+    "period": "7 — 31 dic. 2026",
+    "scheduledDailyFormat": true,
+    "sourceNote": "Chocolatada: sábado 19 de diciembre, show desde las 4:00 p. m. Bandido Pass es la prioridad comercial. Cinco portadas aprobadas; demás propuestas en revisión. Cuatro adaptaciones pendientes.",
+    "resources": [
+      {
+        "label": "Moodboard mascota",
+        "path": "img/car-wash-el-bandido/moodboard-mascota.png"
+      },
+      {
+        "label": "Moodboard social media",
+        "path": "img/car-wash-el-bandido/moodboard-social-media.png"
+      },
+      {
+        "label": "Fachada real",
+        "path": "img/car-wash-el-bandido/fachada-real.png"
+      }
+    ],
+    "pieces": [
+      {
+        "id": "EB-P01",
+        "date": "2026-12-07",
+        "week": 1,
+        "type": "Post",
+        "title": "Gran chocolatada navideña",
+        "headline": "Gran chocolatada navideña",
+        "caption": "¡Ven a compartir una Navidad en modo Bandido! Este sábado 19 de diciembre, show desde las 4:00 p. m. ¡Te esperamos!",
+        "objective": "Convocatoria al evento",
+        "graphic": "Fachada real decorada, mascota de apoyo, fecha y hora visibles.",
+        "image": "img/car-wash-el-bandido/EB-P01.png",
+        "imageTarget": "img/car-wash-el-bandido/EB-P01.png",
+        "status": "Por revisar",
+        "notes": "",
+        "width": 1080,
+        "height": 1350,
+        "channels": "Instagram / Facebook",
+        "ads": "Propuesto para Meta Ads"
+      },
+      {
+        "id": "EB-V01",
+        "date": "2026-12-08",
+        "week": 1,
+        "type": "Video",
+        "title": "Gran chocolatada navideña",
+        "headline": "Gran chocolatada navideña",
+        "caption": "Este sábado 19 de diciembre te esperamos en nuestra chocolatada. Show desde las 4:00 p. m.",
+        "objective": "Convocatoria",
+        "graphic": "Fachada real y decoración navideña.",
+        "image": "img/car-wash-el-bandido/EB-V01.png",
+        "imageTarget": "img/car-wash-el-bandido/EB-V01.png",
+        "status": "Aprobado",
+        "notes": "Portada aprobada; video pendiente de grabación y edición. ",
+        "width": 1080,
+        "height": 1920,
+        "channels": "Instagram / TikTok / Facebook Reels",
+        "ads": "Propuesto para Meta Ads",
+        "concept": "Gran chocolatada navideña",
+        "referenceKind": "Portada de reel",
+        "referenceTemplate": false,
+        "screenText": "Gran chocolatada navideña",
+        "scriptBlocks": [
+          {
+            "label": "Entrada",
+            "direction": "Mostrar fachada decorada",
+            "text": "¡Se viene la Navidad Bandida!"
+          },
+          {
+            "label": "Desarrollo",
+            "direction": "Mostrar adornos y preparar invitación",
+            "text": "Ven a compartir nuestra chocolatada este sábado 19 de diciembre."
+          },
+          {
+            "label": "Cierre",
+            "direction": "Fecha y hora en pantalla",
+            "text": "El show empieza a las 4 de la tarde. ¡Te esperamos!"
+          }
+        ],
+        "script": "Entrada | Mostrar fachada decorada\n¡Se viene la Navidad Bandida!\n\nDesarrollo | Mostrar adornos y preparar invitación\nVen a compartir nuestra chocolatada este sábado 19 de diciembre.\n\nCierre | Fecha y hora en pantalla\nEl show empieza a las 4 de la tarde. ¡Te esperamos!"
+      },
+      {
+        "id": "EB-P02",
+        "date": "2026-12-09",
+        "week": 1,
+        "type": "Post",
+        "title": "Bandido Pass – Membresía mensual",
+        "headline": "Bandido Pass – Membresía mensual",
+        "caption": "Mantén tu auto impecable durante todo el mes con Bandido Pass. Consulta nuestros planes y beneficios.",
+        "objective": "Captación de miembros",
+        "graphic": "Tarjeta de membresía y vehículos realistas.",
+        "image": "img/car-wash-el-bandido/EB-P02.png",
+        "imageTarget": "img/car-wash-el-bandido/EB-P02.png",
+        "status": "Por revisar",
+        "notes": "Precios y condiciones pendientes de validación.",
+        "width": 1080,
+        "height": 1350,
+        "channels": "Instagram / Facebook",
+        "ads": "Propuesto para Meta Ads"
+      },
+      {
+        "id": "EB-V02",
+        "date": "2026-12-10",
+        "week": 1,
+        "type": "Video",
+        "title": "Llega Bandido Pass",
+        "headline": "Llega Bandido Pass",
+        "caption": "Conoce nuestra membresía mensual para mantener tu auto impecable. Escríbenos para conocer los planes.",
+        "objective": "Venta de membresías",
+        "graphic": "Tarjeta Bandido Pass y auto en proceso de lavado.",
+        "image": "img/car-wash-el-bandido/EB-V02.png",
+        "imageTarget": "img/car-wash-el-bandido/EB-V02.png",
+        "status": "Aprobado",
+        "notes": "Portada aprobada; video pendiente de grabación y edición. Validar planes y precios antes de grabar.",
+        "width": 1080,
+        "height": 1920,
+        "channels": "Instagram / TikTok / Facebook Reels",
+        "ads": "Propuesto para Meta Ads",
+        "concept": "Llega Bandido Pass",
+        "referenceKind": "Portada de reel",
+        "referenceTemplate": false,
+        "screenText": "Llega Bandido Pass",
+        "scriptBlocks": [
+          {
+            "label": "Entrada",
+            "direction": "Tarjeta y auto limpio",
+            "text": "¡Llega Bandido Pass!"
+          },
+          {
+            "label": "Desarrollo",
+            "direction": "Explicar membresía",
+            "text": "Elige tu plan de lavados y disfruta beneficios durante 30 días."
+          },
+          {
+            "label": "Cierre",
+            "direction": "Tarjeta y CTA",
+            "text": "Consulta los planes y hazte miembro."
+          }
+        ],
+        "script": "Entrada | Tarjeta y auto limpio\n¡Llega Bandido Pass!\n\nDesarrollo | Explicar membresía\nElige tu plan de lavados y disfruta beneficios durante 30 días.\n\nCierre | Tarjeta y CTA\nConsulta los planes y hazte miembro."
+      },
+      {
+        "id": "EB-P03",
+        "date": "2026-12-11",
+        "week": 1,
+        "type": "Post",
+        "title": "Promoción navideña – Lavado completo + encerado",
+        "headline": "Promoción navideña – Lavado completo + encerado",
+        "caption": "¡Tu nave también merece Navidad! Consulta nuestra promoción de lavado completo + encerado y reserva tu visita.",
+        "objective": "Venta de lavados",
+        "graphic": "Vehículo realista, espuma, detalles navideños discretos.",
+        "image": "img/car-wash-el-bandido/EB-P03.png",
+        "imageTarget": "img/car-wash-el-bandido/EB-P03.png",
+        "status": "Por revisar",
+        "notes": "Precio promocional pendiente de confirmación.",
+        "width": 1080,
+        "height": 1350,
+        "channels": "Instagram / Facebook",
+        "ads": "Propuesto para Meta Ads"
+      },
+      {
+        "id": "EB-V03",
+        "date": "2026-12-12",
+        "week": 1,
+        "type": "Video",
+        "title": "Lavado de alta gama",
+        "headline": "Lavado de alta gama",
+        "caption": "Cada detalle cuenta. Conoce el cuidado que le damos a tu nave.",
+        "objective": "Posicionamiento premium",
+        "graphic": "Tomas reales de espuma, aros y acabados.",
+        "image": "img/car-wash-el-bandido/EB-V03.png",
+        "imageTarget": "img/car-wash-el-bandido/EB-V03.png",
+        "status": "Aprobado",
+        "notes": "Portada aprobada; video pendiente de grabación y edición. ",
+        "width": 1080,
+        "height": 1920,
+        "channels": "Instagram / TikTok / Facebook Reels",
+        "ads": "Orgánico",
+        "concept": "Lavado de alta gama",
+        "referenceKind": "Portada de reel",
+        "referenceTemplate": false,
+        "screenText": "Lavado de alta gama",
+        "scriptBlocks": [
+          {
+            "label": "Entrada",
+            "direction": "Primer plano de auto de alta gama",
+            "text": "Tu nave merece un trato premium."
+          },
+          {
+            "label": "Desarrollo",
+            "direction": "Proceso, espuma y detalles",
+            "text": ""
+          },
+          {
+            "label": "Cierre",
+            "direction": "Resultado final",
+            "text": "Visítanos en Car Wash El Bandido."
+          }
+        ],
+        "script": "Entrada | Primer plano de auto de alta gama\nTu nave merece un trato premium.\n\nDesarrollo | Proceso, espuma y detalles\n\n\nCierre | Resultado final\nVisítanos en Car Wash El Bandido."
+      },
+      {
+        "id": "EB-C01",
+        "date": "2026-12-14",
+        "week": 2,
+        "type": "Post",
+        "title": "¡Faltan 5 días!",
+        "headline": "¡Faltan 5 días!",
+        "caption": "¡Faltan 5 días! Gran chocolatada navideña: sábado 19 de diciembre, show desde las 4:00 p. m. ¡Te esperamos!",
+        "objective": "Cuenta regresiva y convocatoria",
+        "graphic": "Mantener plantilla de cuenta regresiva; usar fachada real y elementos navideños.",
+        "image": "img/car-wash-el-bandido/EB-C01.png",
+        "imageTarget": "img/car-wash-el-bandido/EB-C01.png",
+        "status": "Por revisar",
+        "notes": "Propuesta generada; ajustar fondo al local real antes de publicar.",
+        "width": 1080,
+        "height": 1350,
+        "channels": "Instagram / Facebook",
+        "ads": "Orgánico"
+      },
+      {
+        "id": "EB-C02",
+        "date": "2026-12-15",
+        "week": 2,
+        "type": "Post",
+        "title": "¡Faltan 4 días!",
+        "headline": "¡Faltan 4 días!",
+        "caption": "¡Faltan 4 días! Gran chocolatada navideña: sábado 19 de diciembre, show desde las 4:00 p. m. ¡Te esperamos!",
+        "objective": "Cuenta regresiva y convocatoria",
+        "graphic": "Mantener plantilla de cuenta regresiva; usar fachada real y elementos navideños.",
+        "image": "",
+        "imageTarget": "img/car-wash-el-bandido/EB-C02.png",
+        "status": "Bosquejo",
+        "notes": "Adaptación pendiente a partir de la plantilla de 5 días.",
+        "width": 1080,
+        "height": 1350,
+        "channels": "Instagram / Facebook",
+        "ads": "Orgánico"
+      },
+      {
+        "id": "EB-C03",
+        "date": "2026-12-16",
+        "week": 2,
+        "type": "Post",
+        "title": "¡Faltan 3 días!",
+        "headline": "¡Faltan 3 días!",
+        "caption": "¡Faltan 3 días! Gran chocolatada navideña: sábado 19 de diciembre, show desde las 4:00 p. m. ¡Te esperamos!",
+        "objective": "Cuenta regresiva y convocatoria",
+        "graphic": "Mantener plantilla de cuenta regresiva; usar fachada real y elementos navideños.",
+        "image": "",
+        "imageTarget": "img/car-wash-el-bandido/EB-C03.png",
+        "status": "Bosquejo",
+        "notes": "Adaptación pendiente a partir de la plantilla de 5 días.",
+        "width": 1080,
+        "height": 1350,
+        "channels": "Instagram / Facebook",
+        "ads": "Orgánico"
+      },
+      {
+        "id": "EB-V04",
+        "date": "2026-12-16",
+        "week": 2,
+        "type": "Video",
+        "title": "Promos de diciembre",
+        "headline": "Promos de diciembre",
+        "caption": "Cierra diciembre con tu auto impecable. Consulta nuestro lavado completo + encerado.",
+        "objective": "Venta de lavados",
+        "graphic": "Auto realista como protagonista; detalles navideños.",
+        "image": "img/car-wash-el-bandido/EB-V04.png",
+        "imageTarget": "img/car-wash-el-bandido/EB-V04.png",
+        "status": "Aprobado",
+        "notes": "Portada aprobada; video pendiente de grabación y edición. Precio pendiente de confirmación.",
+        "width": 1080,
+        "height": 1920,
+        "channels": "Instagram / TikTok / Facebook Reels",
+        "ads": "Propuesto para Meta Ads",
+        "concept": "Promos de diciembre",
+        "referenceKind": "Portada de reel",
+        "referenceTemplate": false,
+        "screenText": "Promos de diciembre",
+        "scriptBlocks": [
+          {
+            "label": "Entrada",
+            "direction": "Auto antes del servicio",
+            "text": "¡Diciembre en modo Bandido!"
+          },
+          {
+            "label": "Desarrollo",
+            "direction": "Lavado y encerado",
+            "text": "Consulta nuestra promoción de temporada."
+          },
+          {
+            "label": "Cierre",
+            "direction": "Auto terminado",
+            "text": "Reserva tu lavado."
+          }
+        ],
+        "script": "Entrada | Auto antes del servicio\n¡Diciembre en modo Bandido!\n\nDesarrollo | Lavado y encerado\nConsulta nuestra promoción de temporada.\n\nCierre | Auto terminado\nReserva tu lavado."
+      },
+      {
+        "id": "EB-C04",
+        "date": "2026-12-17",
+        "week": 2,
+        "type": "Post",
+        "title": "¡Faltan 2 días!",
+        "headline": "¡Faltan 2 días!",
+        "caption": "¡Faltan 2 días! Gran chocolatada navideña: sábado 19 de diciembre, show desde las 4:00 p. m. ¡Te esperamos!",
+        "objective": "Cuenta regresiva y convocatoria",
+        "graphic": "Mantener plantilla de cuenta regresiva; usar fachada real y elementos navideños.",
+        "image": "",
+        "imageTarget": "img/car-wash-el-bandido/EB-C04.png",
+        "status": "Bosquejo",
+        "notes": "Adaptación pendiente a partir de la plantilla de 5 días.",
+        "width": 1080,
+        "height": 1350,
+        "channels": "Instagram / Facebook",
+        "ads": "Orgánico"
+      },
+      {
+        "id": "EB-C05",
+        "date": "2026-12-18",
+        "week": 2,
+        "type": "Post",
+        "title": "¡Falta 1 día!",
+        "headline": "¡Falta 1 día!",
+        "caption": "¡Falta 1 día! Gran chocolatada navideña: sábado 19 de diciembre, show desde las 4:00 p. m. ¡Te esperamos!",
+        "objective": "Cuenta regresiva y convocatoria",
+        "graphic": "Mantener plantilla de cuenta regresiva; usar fachada real y elementos navideños.",
+        "image": "",
+        "imageTarget": "img/car-wash-el-bandido/EB-C05.png",
+        "status": "Bosquejo",
+        "notes": "Adaptación pendiente a partir de la plantilla de 5 días.",
+        "width": 1080,
+        "height": 1350,
+        "channels": "Instagram / Facebook",
+        "ads": "Orgánico"
+      },
+      {
+        "id": "EB-V05",
+        "date": "2026-12-18",
+        "week": 2,
+        "type": "Video",
+        "title": "Te invitamos a nuestra chocolatada",
+        "headline": "Te invitamos a nuestra chocolatada",
+        "caption": "¡Mañana es el gran día! Sábado 19 de diciembre, show desde las 4:00 p. m.",
+        "objective": "Recordación",
+        "graphic": "Fotografía real del local.",
+        "image": "img/car-wash-el-bandido/EB-V05.png",
+        "imageTarget": "img/car-wash-el-bandido/EB-V05.png",
+        "status": "Aprobado",
+        "notes": "Portada aprobada; video pendiente de grabación y edición. ",
+        "width": 1080,
+        "height": 1920,
+        "channels": "Instagram / TikTok / Facebook Reels",
+        "ads": "Propuesto para Meta Ads",
+        "concept": "Te invitamos a nuestra chocolatada",
+        "referenceKind": "Portada de reel",
+        "referenceTemplate": false,
+        "screenText": "Te invitamos a nuestra chocolatada",
+        "scriptBlocks": [
+          {
+            "label": "Entrada",
+            "direction": "Fachada real",
+            "text": "¡Mañana nos vemos!"
+          },
+          {
+            "label": "Desarrollo",
+            "direction": "Detalles navideños",
+            "text": "Te esperamos en nuestra gran chocolatada."
+          },
+          {
+            "label": "Cierre",
+            "direction": "Fecha y hora",
+            "text": "Sábado 19, show desde las 4:00 p. m."
+          }
+        ],
+        "script": "Entrada | Fachada real\n¡Mañana nos vemos!\n\nDesarrollo | Detalles navideños\nTe esperamos en nuestra gran chocolatada.\n\nCierre | Fecha y hora\nSábado 19, show desde las 4:00 p. m."
+      },
+      {
+        "id": "EB-C06",
+        "date": "2026-12-19",
+        "week": 2,
+        "type": "Post",
+        "title": "¡Hoy es el gran día!",
+        "headline": "¡Hoy es el gran día!",
+        "caption": "¡Hoy es el gran día! Gran chocolatada navideña: sábado 19 de diciembre, show desde las 4:00 p. m. ¡Te esperamos!",
+        "objective": "Cuenta regresiva y convocatoria",
+        "graphic": "Mantener plantilla de cuenta regresiva; usar fachada real y elementos navideños.",
+        "image": "img/car-wash-el-bandido/EB-C06.png",
+        "imageTarget": "img/car-wash-el-bandido/EB-C06.png",
+        "status": "Por revisar",
+        "notes": "Propuesta generada; pendiente de aprobación.",
+        "width": 1080,
+        "height": 1350,
+        "channels": "Instagram / Facebook",
+        "ads": "Orgánico"
+      },
+      {
+        "id": "EB-V06",
+        "date": "2026-12-21",
+        "week": 3,
+        "type": "Video",
+        "title": "Así vivimos nuestra chocolatada",
+        "headline": "Así vivimos nuestra chocolatada",
+        "caption": "Gracias por compartir nuestra Navidad Bandida.",
+        "objective": "Comunidad y humanización",
+        "graphic": "Usar imágenes reales de la chocolatada del día 19.",
+        "image": "img/car-wash-el-bandido/EB-V06.png",
+        "imageTarget": "img/car-wash-el-bandido/EB-V06.png",
+        "status": "Por revisar",
+        "notes": "Portada propuesta; video pendiente de grabación y edición. La portada generada usa un garaje ilustrativo; reemplazar fondo por fotografía real del local o evento antes de publicar. No representa la cobertura real.",
+        "width": 1080,
+        "height": 1920,
+        "channels": "Instagram / TikTok / Facebook Reels",
+        "ads": "Orgánico",
+        "concept": "Así vivimos nuestra chocolatada",
+        "referenceKind": "Portada de reel",
+        "referenceTemplate": false,
+        "screenText": "Así vivimos nuestra chocolatada",
+        "scriptBlocks": [
+          {
+            "label": "Entrada",
+            "direction": "Tomas reales del evento",
+            "text": "Así vivimos nuestra chocolatada."
+          },
+          {
+            "label": "Desarrollo",
+            "direction": "Show, chocolate y momentos reales con autorización",
+            "text": ""
+          },
+          {
+            "label": "Cierre",
+            "direction": "Agradecimiento",
+            "text": "Gracias por ser parte de nuestra Navidad Bandida."
+          }
+        ],
+        "script": "Entrada | Tomas reales del evento\nAsí vivimos nuestra chocolatada.\n\nDesarrollo | Show, chocolate y momentos reales con autorización\n\n\nCierre | Agradecimiento\nGracias por ser parte de nuestra Navidad Bandida."
+      },
+      {
+        "id": "EB-V07",
+        "date": "2026-12-26",
+        "week": 3,
+        "type": "Video",
+        "title": "Ahorra con Bandido Pass",
+        "headline": "Ahorra con Bandido Pass",
+        "caption": "¿Cuánto gastas lavando tu auto al mes? Consulta el Bandido Pass y elige tu membresía.",
+        "objective": "Conversión y venta de membresías",
+        "graphic": "Tarjeta de membresía y auto realista.",
+        "image": "img/car-wash-el-bandido/EB-V07.png",
+        "imageTarget": "img/car-wash-el-bandido/EB-V07.png",
+        "status": "Por revisar",
+        "notes": "Portada propuesta; video pendiente de grabación y edición. Validar precios, beneficios y condiciones antes de publicar.",
+        "width": 1080,
+        "height": 1920,
+        "channels": "Instagram / TikTok / Facebook Reels",
+        "ads": "Propuesto para Meta Ads",
+        "concept": "Ahorra con Bandido Pass",
+        "referenceKind": "Portada de reel",
+        "referenceTemplate": false,
+        "screenText": "Ahorra con Bandido Pass",
+        "scriptBlocks": [
+          {
+            "label": "Entrada",
+            "direction": "Auto y tarjeta",
+            "text": "¿Cuánto gastas lavando tu auto al mes?"
+          },
+          {
+            "label": "Desarrollo",
+            "direction": "Comparación con precios confirmados",
+            "text": "Con Bandido Pass puedes acceder a lavados y beneficios según tu plan."
+          },
+          {
+            "label": "Cierre",
+            "direction": "Tarjeta",
+            "text": "Consulta cómo afiliarte."
+          }
+        ],
+        "script": "Entrada | Auto y tarjeta\n¿Cuánto gastas lavando tu auto al mes?\n\nDesarrollo | Comparación con precios confirmados\nCon Bandido Pass puedes acceder a lavados y beneficios según tu plan.\n\nCierre | Tarjeta\nConsulta cómo afiliarte."
+      },
+      {
+        "id": "EB-V08",
+        "date": "2026-12-29",
+        "week": 4,
+        "type": "Video",
+        "title": "Último lavado del año",
+        "headline": "Último lavado del año",
+        "caption": "Que el 2027 te encuentre impecable. Reserva tu último lavado del año.",
+        "objective": "Venta y retorno en enero",
+        "graphic": "Vehículo limpio como protagonista.",
+        "image": "img/car-wash-el-bandido/EB-V08.png",
+        "imageTarget": "img/car-wash-el-bandido/EB-V08.png",
+        "status": "Por revisar",
+        "notes": "Portada propuesta; video pendiente de grabación y edición. Cupón de enero sujeto a confirmación.",
+        "width": 1080,
+        "height": 1920,
+        "channels": "Instagram / TikTok / Facebook Reels",
+        "ads": "Propuesto para Meta Ads",
+        "concept": "Último lavado del año",
+        "referenceKind": "Portada de reel",
+        "referenceTemplate": false,
+        "screenText": "Último lavado del año",
+        "scriptBlocks": [
+          {
+            "label": "Entrada",
+            "direction": "Auto en lavado",
+            "text": "¡Último lavado del año!"
+          },
+          {
+            "label": "Desarrollo",
+            "direction": "Proceso y resultado",
+            "text": "Despide el 2026 con tu nave impecable."
+          },
+          {
+            "label": "Cierre",
+            "direction": "Auto terminado",
+            "text": "Reserva tu visita a El Bandido."
+          }
+        ],
+        "script": "Entrada | Auto en lavado\n¡Último lavado del año!\n\nDesarrollo | Proceso y resultado\nDespide el 2026 con tu nave impecable.\n\nCierre | Auto terminado\nReserva tu visita a El Bandido."
+      }
+    ]
   }
 ];
